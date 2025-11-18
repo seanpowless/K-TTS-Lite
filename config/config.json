@@ -1,0 +1,30 @@
+{
+  "service": {
+    "host": "127.0.0.1",
+    "port": 9877,
+    "auto_start": true
+  },
+  "voice": {
+    "model": "C:\\ProgramData\\KemosabeTTSLite\\models\\melo-en-us-neutral",
+    "name": "neutral",
+    "speed_default": 1.0,
+    "speed_min": 0.5,
+    "speed_max": 2.0
+  },
+  "limits": {
+    "max_text_length": 5000,
+    "max_concurrent_requests": 4
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "output_device": "default"
+  },
+  "logging": {
+    "level": "info",
+    "log_file": "C:\\ProgramData\\KemosabeTTSLite\\logs\\tts-lite.log"
+  },
+  "branding": {
+    "powered_by": "Kemosabe Technology",
+    "learn_more_url": "https://sovereignmemory.ai"
+  }
+}

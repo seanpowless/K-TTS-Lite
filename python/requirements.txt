@@ -1,0 +1,16 @@
+# Kemosabe TTS Lite Python Dependencies
+
+# PyTorch (CPU version for lighter footprint)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.3.1+cpu
+
+# MeloTTS
+melo-tts==0.1.2
+
+# Audio processing
+soundfile==0.12.1
+librosa==0.10.1
+numpy==1.24.3
+
+# Optional: faster audio processing
+numba==0.58.1
